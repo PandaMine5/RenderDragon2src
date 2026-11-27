@@ -1,11 +1,8 @@
 # RenderDragon2Source
-A source code of Render Dragon by PandaMine5
-Works on MCBE 1.21.70 - 1.21.100+ 
+A source code of Render Dragon shaders of 26.60+ 
 
-Requires: 
-- Windows 11
-- Python 3.12 + 
-- Vs Code for editing and running   commands
+Requires:
+- Python 3.11+ 
 
 ## Setup
 
@@ -27,3 +24,6 @@ To compile materials using **Lazurite**, run the following command:
 lazurite build "src" -p all_platform_compatibility
 
 ```
+
+
+<i>Credit is required when using this template or its code when publish own versions!<i>
