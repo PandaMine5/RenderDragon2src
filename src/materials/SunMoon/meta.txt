@@ -1,0 +1,22 @@
+
+-- Affects Sun and Moon's textures on sky
+
+
+/*
+* Available Macros:
+*
+* Passes:
+* - TRANSPARENT_PASS (not used)
+*
+* Instancing:
+* - INSTANCING__OFF (not used)
+* - INSTANCING__ON (not used)
+*
+* Available Resources:
+*
+* Buffers:
+* - uniform lowp sampler2D s_SunMoonTexture;
+*
+* Uniforms:
+* - uniform vec4 SunMoonColor;
+*/

@@ -1,0 +1,26 @@
+
+
+-- Controls sky in End Dimension
+
+
+/*
+* Available Macros:
+*
+* Passes:
+* - OPAQUE_PASS (removed)
+*
+* Instancing:
+* - INSTANCING__OFF (removed)
+* - INSTANCING__ON (removed)
+*
+* Available Resources:
+*
+* Buffers:
+* - uniform lowp sampler2D s_SkyTexture;
+*
+* Uniforms:
+* - uniform vec4 LightDiffuseColorAndIlluminance; (removed)
+* - uniform vec4 LightWorldSpaceDirection; (removed)
+* - uniform vec4 SkyColor;
+* - uniform mat4 UV0Transform;
+*/

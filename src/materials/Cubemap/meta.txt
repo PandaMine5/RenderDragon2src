@@ -1,0 +1,18 @@
+
+-- Controls start screen's Panorama
+
+/*
+* Available Macros:
+*
+* Passes:
+* - OPAQUE_PASS (not used)
+*
+* Available Resources:
+*
+* Buffers:
+* - uniform lowp samplerCube s_MatTexture;
+*
+* Uniforms:
+* - uniform mat4 CubemapRotation;
+* - uniform vec4 SubPixelOffset;
+*/

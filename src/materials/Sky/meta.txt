@@ -1,0 +1,20 @@
+
+-- Controls sky blending when "Beatiful Skies" enabled
+
+
+/*
+* Available Macros:
+*
+* Passes:
+* - OPAQUE_PASS (not used)
+*
+* Instancing:
+* - INSTANCING__OFF (not used)
+* - INSTANCING__ON (not used)
+*
+* Available Resources:
+*
+* Uniforms:
+* - uniform vec4 FogColor;
+* - uniform vec4 SkyColor;
+*/

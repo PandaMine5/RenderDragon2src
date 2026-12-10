@@ -1,0 +1,49 @@
+
+
+-- Affects 3D Items in Hand
+
+
+/*
+* Available Macros:
+*
+* Passes:
+* - ALPHA_TEST_PASS
+* - DEPTH_ONLY_PASS (removed)
+* - DEPTH_ONLY_OPAQUE_PASS (removed)
+* - OPAQUE_PASS
+* - TRANSPARENT_PASS
+*
+* Fancy:
+* - FANCY__OFF
+* - FANCY__ON
+*
+* Instancing:
+* - INSTANCING__OFF (removed)
+* - INSTANCING__ON (removed)
+*
+* MultiColorTint:
+* - MULTI_COLOR_TINT__OFF
+* - MULTI_COLOR_TINT__ON
+*
+* Available Resources:
+*
+* Buffers:
+* - uniform lowp sampler2D s_MatTexture;
+*
+* Uniforms:
+* - uniform vec4 AlphaMaskedTint;
+* - uniform vec4 BlockLightColor;
+* - uniform vec4 ChangeColor;
+* - uniform vec4 ColorBased;
+* - uniform vec4 DitherParams;
+* - uniform vec4 DitherParams2[3];
+* - uniform vec4 DitheringEnabledToggle;
+* - uniform vec4 FogColor;
+* - uniform vec4 FogControl;
+* - uniform vec4 MatColor;
+* - uniform vec4 MultiplicativeTintColor;
+* - uniform vec4 OverlayColor;
+* - uniform vec4 SubPixelOffset;
+* - uniform vec4 TileLightColor;
+* - uniform vec4 TileLightIntensity;
+*/

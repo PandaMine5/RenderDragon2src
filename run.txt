@@ -1,0 +1,61 @@
+#26.60
+
+
+lazurite build "src" -p all_platform_compatibility --shaderc-args="-O 3 --preprocess" 
+
+
+
+
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Actor.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque,Transparent" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ActorGlint.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandColor.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandColorGlint.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandTextured.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" --remove-flags-per-pass "Opaque=Dithering,RenderAsBillboards;Transparent=RenderAsBillboards,Seasons" --set-varying-precision "clipPosition=mediump;color0=lowp;ditheringAndMaskTinting=lowp;fog=lowp;lightmapUV=lowp;position=highp;texcoord0=highp;worldPosition=mediump" -i "src/vanilla/RenderChunk.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Clouds.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Sky.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/EndSky.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Stars.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/SunMoon.material.json" && ^
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Particle.material.json"
+
+
+
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Actor.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque,Transparent" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ActorGlint.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandColor.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandColorGlint.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/ItemInHandTextured.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-passes "DepthOnlyAlphaTest,DepthOnlyOpaque" --remove-uniforms "GlobalRoughness,LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" --remove-flags-per-pass "Opaque=Dithering,RenderAsBillboards;Transparent=RenderAsBillboards,Seasons" --set-varying-precision "clipPosition=mediump;color0=lowp;ditheringAndMaskTinting=lowp;fog=lowp;lightmapUV=lowp;position=highp;texcoord0=highp;worldPosition=mediump" -i "src/vanilla/RenderChunk.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Clouds.material.json" 
+ 
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Sky.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/EndSky.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Stars.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/SunMoon.material.json"
+
+
+python minify_mb_jsons.py --remove-flags "Instancing" --remove-uniforms "LightDiffuseColorAndIlluminance,LightWorldSpaceDirection" -i "src/vanilla/Particle.material.json" 

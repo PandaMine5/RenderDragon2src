@@ -1,0 +1,9 @@
+*.bin
+*.exe
+*.bin
+*.zip
+
+.vscode/
+.venv/
+unused/
+unused_mats/
