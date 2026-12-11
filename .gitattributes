@@ -1,6 +1,0 @@
-*.sc linguist-language=GLSL
-*.py linguist-vendored
-*.h linguist-vendored
-*.json linguist-detectable
-
-* text=auto eol=lf
