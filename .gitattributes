@@ -1,5 +1,3 @@
-*.sc linguist-language=HLSL
-*.h  linguist-language=HLSL
-*.py linguist-language=HLSL
-
+*.sc linguist-language=GLSL
+*.h linguist-language=GLSL
 * text=auto eol=lf
